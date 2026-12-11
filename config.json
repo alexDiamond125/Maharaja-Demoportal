@@ -1,0 +1,73 @@
+{
+  "headerWhatsApp": {
+    "show": true,
+    "text": "WhatsApp",
+    "number": "919876543210"
+  },
+  "heroButtons": {
+    "officialSite": {
+      "text": "Maharaja Official Site",
+      "url": "https://maharajaonlinebook.co"
+    },
+    "whatsApp": {
+      "text": "NEW ID On WhatsApp",
+      "number": "919928006221"
+    }
+  },
+  "vipDesk": {
+    "whatsApp": {
+      "text": "Connect on WhatsApp",
+      "number": "919876543210"
+    },
+    "telegram": {
+      "text": "Join Telegram Channel",
+      "url": "https://t.me/your_telegram_channel"
+    }
+  },
+  "demos": [
+    {
+      "tag": "Mataberi Portal",
+      "title": "Mataberi Exchange",
+      "description": "Ultra-fast sports exchange interface featuring real-time market odds, live fancy books, and zero-latency execution.",
+      "accent": "crimson",
+      "buttonText": "Launch Demo",
+      "url": "https://mataberiexch.com",
+      "username": "mahaexch1",
+      "password": "Ab1234567",
+      "status": "ONLINE"
+    },
+    {
+      "tag": "Silverbhai Portal",
+      "title": "Silverbhai Exchange",
+      "description": "High-liquidity exchange platform with an intuitive dashboard, seamless live score tracking, and smooth multi-market betting.",
+      "accent": "cyan",
+      "buttonText": "Launch Demo",
+      "url": "http://silverbhai.com",
+      "username": "mahaexch3",
+      "password": "Ab1234567",
+      "status": "ONLINE"
+    },
+    {
+      "tag": "All Panel Portal",
+      "title": "All Panel Exchange",
+      "description": "Flagship all-in-one betting exchange engine with wide sport coverage, instant exposure tracking, and premium user experience.",
+      "accent": "violet",
+      "buttonText": "Launch Demo",
+      "url": "https://exchallid.com/",
+      "username": "mahaexch2",
+      "password": "Ab1234567",
+      "status": "ONLINE"
+    },
+    {
+      "tag": "All Panel 777 Portal",
+      "title": "All Panel 777 Exchange",
+      "description": "Next-generation speed portal engineered for high-volume transactions, live casino suites, and rapid bet slip placements.",
+      "accent": "emerald",
+      "buttonText": "Launch Demo",
+      "url": "https://allpanel777.game/",
+      "username": "mahaexch4",
+      "password": "Ab1234567",
+      "status": "ONLINE"
+    }
+  ]
+}
